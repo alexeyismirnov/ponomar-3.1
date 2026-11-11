@@ -531,8 +531,8 @@ packages:
   flutter_toolkit:
     dependency: "direct main"
     description:
-      path: "/home/alexey/workspace/flutter_toolkit"
-      relative: false
+      path: "../flutter_toolkit"
+      relative: true
     source: path
     version: "1.0.0"
   flutter_web_plugins:
@@ -1289,15 +1289,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "15.0.2"
-  vocsy_epub_viewer:
-    dependency: "direct main"
-    description:
-      path: "."
-      ref: HEAD
-      resolved-ref: "2f6bd5e64ea0644329d4755fdf160b0ce82d7d12"
-      url: "https://github.com/alexeyismirnov/vocsy_epub_viewer.git"
-    source: git
-    version: "3.0.0"
   watcher:
     dependency: transitive
     description:
